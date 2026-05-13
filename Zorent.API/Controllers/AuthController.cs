@@ -146,6 +146,7 @@ namespace Zorent.API.Controllers
             var account =
     await _context.Accounts
         .FirstOrDefaultAsync(a =>
+            a.AccountNumber != null &&
             a.AccountNumber.Trim() == accountNumber.Trim()
         );
 
